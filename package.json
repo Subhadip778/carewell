@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": "20.x" },
+  "engines": { "node": "26.x" },
   "scripts": {
     "build": "npm --prefix client install && npm --prefix client run build",
     "dev:server": "node --watch server/server.js",
